@@ -1,0 +1,1250 @@
+{
+"version": 1,
+"generated_at": 1798029974,
+"unit": "µSv/h",
+"attribution": "Air quality data: uRADMonitor (https://www.uradmonitor.com), licensed under CC BY 4.0",
+"stations": [
+{
+"id": "11000001",
+"city": "Casselberry",
+"country": "US",
+"lat": 28.66,
+"lon": -81.31,
+"usvh": 0.107,
+"measured_at": 1798029923
+},
+{
+"id": "1100000A",
+"city": "Lillerød",
+"country": "DK",
+"lat": 55.87,
+"lon": 12.36,
+"usvh": 0.171,
+"measured_at": 1798029927
+},
+{
+"id": "1100000E",
+"city": "Oradea",
+"country": "RO",
+"lat": 47.11,
+"lon": 21.94,
+"usvh": 0.12,
+"measured_at": 1798029914
+},
+{
+"id": "11000016",
+"city": "Jar",
+"country": "NO",
+"lat": 59.93,
+"lon": 10.61,
+"usvh": 0.133,
+"measured_at": 1798029925
+},
+{
+"id": "11000018",
+"city": "Saint Aupre",
+"country": "FR",
+"lat": 45.41,
+"lon": 5.66,
+"usvh": 0.126,
+"measured_at": 1798029948
+},
+{
+"id": "11000023",
+"city": "Buffalo",
+"country": "US",
+"lat": 42.92,
+"lon": -78.87,
+"usvh": 0.101,
+"measured_at": 1798029744
+},
+{
+"id": "11000026",
+"city": "Frankenthal",
+"country": "DE",
+"lat": 49.54,
+"lon": 8.36,
+"usvh": 0.145,
+"measured_at": 1798029936
+},
+{
+"id": "1100003D",
+"city": "Abilene",
+"country": "US",
+"lat": 32.37,
+"lon": -99.74,
+"usvh": 0.076,
+"measured_at": 1798029943
+},
+{
+"id": "11000043",
+"city": "Milton",
+"country": "CA",
+"lat": 43.53,
+"lon": -79.85,
+"usvh": 0.114,
+"measured_at": 1798029932
+},
+{
+"id": "11000044",
+"city": "Adelaide",
+"country": "AU",
+"lat": -34.93,
+"lon": 138.6,
+"usvh": 0.095,
+"measured_at": 1798029970
+},
+{
+"id": "11000055",
+"city": "San Diego",
+"country": "US",
+"lat": 32.82,
+"lon": -117.2,
+"usvh": 0.114,
+"measured_at": 1798029970
+},
+{
+"id": "11000059",
+"city": "Krems an der Donau -",
+"country": "AT",
+"lat": 48.42,
+"lon": 15.56,
+"usvh": 0.126,
+"measured_at": 1798029927
+},
+{
+"id": "1100005E",
+"city": "Taftea",
+"country": "SE",
+"lat": 63.84,
+"lon": 20.48,
+"usvh": 0.114,
+"measured_at": 1798029951
+},
+{
+"id": "11000064",
+"city": "Kallnach",
+"country": "CH",
+"lat": 47.03,
+"lon": 7.24,
+"usvh": 0.114,
+"measured_at": 1798029916
+},
+{
+"id": "1100006E",
+"city": "Chesham",
+"country": "GB",
+"lat": 55.96,
+"lon": -3.28,
+"usvh": 0.171,
+"measured_at": 1798029954
+},
+{
+"id": "11000074",
+"city": "ALCOCHETE",
+"country": "PT",
+"lat": 38.75,
+"lon": -8.96,
+"usvh": 0.107,
+"measured_at": 1798029957
+},
+{
+"id": "11000078",
+"city": "Malle",
+"country": "BE",
+"lat": 51.3,
+"lon": 4.68,
+"usvh": 0.145,
+"measured_at": 1798029972
+},
+{
+"id": "1100007B",
+"city": "Trenton",
+"country": "US",
+"lat": 42.13,
+"lon": -83.22,
+"usvh": 0.114,
+"measured_at": 1798029928
+},
+{
+"id": "1100007E",
+"city": "Weatherford",
+"country": "US",
+"lat": 32.68,
+"lon": -97.78,
+"usvh": 0.145,
+"measured_at": 1798029948
+},
+{
+"id": "11000083",
+"city": "Neustadt",
+"country": "DE",
+"lat": 49.34,
+"lon": 8.15,
+"usvh": 0.126,
+"measured_at": 1798029962
+},
+{
+"id": "1100008F",
+"city": "Oxnard",
+"country": "US",
+"lat": 34.25,
+"lon": -119.16,
+"usvh": 0.158,
+"measured_at": 1798029936
+},
+{
+"id": "11000092",
+"city": "Schaan",
+"country": "LI",
+"lat": 47.16,
+"lon": 9.51,
+"usvh": 0.107,
+"measured_at": 1798029964
+},
+{
+"id": "11000097",
+"city": "Kansas City",
+"country": "US",
+"lat": 39.1,
+"lon": -94.58,
+"usvh": 0.183,
+"measured_at": 1798029968
+},
+{
+"id": "110000A2",
+"city": "Ferbane",
+"country": "IE",
+"lat": 53.27,
+"lon": -7.83,
+"usvh": 0.095,
+"measured_at": 1798029950
+},
+{
+"id": "110000A6",
+"city": "Black Hawk",
+"country": "US",
+"lat": 44.15,
+"lon": -103.31,
+"usvh": 0.139,
+"measured_at": 1798029932
+},
+{
+"id": "110000A9",
+"city": "Rapallo",
+"country": "IT",
+"lat": 44.34,
+"lon": 9.23,
+"usvh": 0.107,
+"measured_at": 1798029918
+},
+{
+"id": "110000AC",
+"city": "Dartmouth",
+"country": "CA",
+"lat": 44.8,
+"lon": -63.39,
+"usvh": 0.12,
+"measured_at": 1798029926
+},
+{
+"id": "110000B7",
+"city": "Carbondale",
+"country": "US",
+"lat": 37.73,
+"lon": -89.2,
+"usvh": 0.114,
+"measured_at": 1798029966
+},
+{
+"id": "110000BB",
+"city": "Templeton",
+"country": "US",
+"lat": 35.57,
+"lon": -120.71,
+"usvh": 0.114,
+"measured_at": 1798029961
+},
+{
+"id": "110000BD",
+"city": "Bad Liebenzell",
+"country": "DE",
+"lat": 48.77,
+"lon": 8.73,
+"usvh": 0.158,
+"measured_at": 1798029963
+},
+{
+"id": "110000BF",
+"city": "Klagenfurt-Viktring",
+"country": "AT",
+"lat": 46.59,
+"lon": 14.28,
+"usvh": 0.139,
+"measured_at": 1798029958
+},
+{
+"id": "110000C3",
+"city": "Zell am Main",
+"country": "DE",
+"lat": 49.82,
+"lon": 9.86,
+"usvh": 0.177,
+"measured_at": 1798029949
+},
+{
+"id": "110000CE",
+"city": "Bethesda",
+"country": "US",
+"lat": 38.96,
+"lon": -77.13,
+"usvh": 0.12,
+"measured_at": 1798029961
+},
+{
+"id": "110000D7",
+"city": "Fern Tree",
+"country": "AU",
+"lat": -42.92,
+"lon": 147.26,
+"usvh": 0.12,
+"measured_at": 1798029914
+},
+{
+"id": "110000DA",
+"city": "Petoskey, MI",
+"country": "US",
+"lat": 45.39,
+"lon": -84.9,
+"usvh": 0.114,
+"measured_at": 1798029953
+},
+{
+"id": "110000E1",
+"city": "Adelaide",
+"country": "AU",
+"lat": -34.7,
+"lon": 138.66,
+"usvh": 0.088,
+"measured_at": 1798029933
+},
+{
+"id": "110000E4",
+"city": "Seabrook",
+"country": "US",
+"lat": 42.87,
+"lon": -70.86,
+"usvh": 0.114,
+"measured_at": 1798029937
+},
+{
+"id": "110000E6",
+"city": "Caserta",
+"country": "IT",
+"lat": 41.08,
+"lon": 14.35,
+"usvh": 0.158,
+"measured_at": 1798029923
+},
+{
+"id": "11000106",
+"city": "Deopham",
+"country": "GB",
+"lat": 52.56,
+"lon": 1.02,
+"usvh": 0.171,
+"measured_at": 1798029958
+},
+{
+"id": "1100010F",
+"city": "Uster",
+"country": "CH",
+"lat": 47.35,
+"lon": 8.72,
+"usvh": 0.114,
+"measured_at": 1798029931
+},
+{
+"id": "11000115",
+"city": "Mouvaux",
+"country": "FR",
+"lat": 50.7,
+"lon": 3.14,
+"usvh": 0.158,
+"measured_at": 1798029932
+},
+{
+"id": "11000116",
+"city": "Bucharest",
+"country": "RO",
+"lat": 44.42,
+"lon": 26.04,
+"usvh": 0.095,
+"measured_at": 1798029966
+},
+{
+"id": "1100011D",
+"city": "Dublin",
+"country": "IE",
+"lat": 53.3,
+"lon": -6.26,
+"usvh": 0.114,
+"measured_at": 1798029933
+},
+{
+"id": "1100011F",
+"city": "Gruiu",
+"country": "RO",
+"lat": 44.74,
+"lon": 25.06,
+"usvh": 0.139,
+"measured_at": 1798029956
+},
+{
+"id": "11000120",
+"city": "Bardal",
+"country": "NO",
+"lat": 66.22,
+"lon": 13.38,
+"usvh": 0.126,
+"measured_at": 1798029930
+},
+{
+"id": "11000121",
+"city": "Bucharest",
+"country": "RO",
+"lat": 44.42,
+"lon": 26.01,
+"usvh": 0.126,
+"measured_at": 1798029954
+},
+{
+"id": "11000125",
+"city": "Tautii-Magheraus",
+"country": "RO",
+"lat": 47.67,
+"lon": 23.47,
+"usvh": 0.133,
+"measured_at": 1798029961
+},
+{
+"id": "11000126",
+"city": "Sibiu",
+"country": "RO",
+"lat": 45.77,
+"lon": 24.2,
+"usvh": 0.126,
+"measured_at": 1798029967
+},
+{
+"id": "11000128",
+"city": "Ladys Pass",
+"country": "AU",
+"lat": -36.8,
+"lon": 144.68,
+"usvh": 0.114,
+"measured_at": 1798029918
+},
+{
+"id": "1100012C",
+"city": "Chornobyl",
+"country": "UA",
+"lat": 51.28,
+"lon": 30.22,
+"usvh": 0.189,
+"measured_at": 1798029924
+},
+{
+"id": "1100012E",
+"city": "Votylivka",
+"country": "UA",
+"lat": 49.29,
+"lon": 30.51,
+"usvh": 0.145,
+"measured_at": 1798029931
+},
+{
+"id": "1100013A",
+"city": "Vilnius",
+"country": "LT",
+"lat": 54.7,
+"lon": 25.25,
+"usvh": 0.139,
+"measured_at": 1798029950
+},
+{
+"id": "1100013D",
+"city": "Eforie Nord",
+"country": "RO",
+"lat": 44.08,
+"lon": 28.63,
+"usvh": 0.107,
+"measured_at": 1798029914
+},
+{
+"id": "1100013F",
+"city": "Bucharest",
+"country": "RO",
+"lat": 44.48,
+"lon": 26.07,
+"usvh": 0.133,
+"measured_at": 1798029968
+},
+{
+"id": "11000144",
+"city": "Marhanets",
+"country": "UA",
+"lat": 47.65,
+"lon": 34.65,
+"usvh": 0.145,
+"measured_at": 1798029911
+},
+{
+"id": "11000147",
+"city": "Stryi",
+"country": "UA",
+"lat": 49.26,
+"lon": 23.85,
+"usvh": 0.126,
+"measured_at": 1798029962
+},
+{
+"id": "1100014E",
+"city": "Hiroshima",
+"country": "JP",
+"lat": 34.4,
+"lon": 132.47,
+"usvh": 0.133,
+"measured_at": 1798029950
+},
+{
+"id": "11000151",
+"city": "Tatariv",
+"country": "UA",
+"lat": 48.34,
+"lon": 24.57,
+"usvh": 0.12,
+"measured_at": 1798029959
+},
+{
+"id": "11000152",
+"city": "Cherkasy",
+"country": "UA",
+"lat": 49.41,
+"lon": 32.05,
+"usvh": 0.177,
+"measured_at": 1798029957
+},
+{
+"id": "11000154",
+"city": "Arbuzynka",
+"country": "UA",
+"lat": 47.91,
+"lon": 31.31,
+"usvh": 0.171,
+"measured_at": 1798029965
+},
+{
+"id": "11000165",
+"city": "Carlsbourg",
+"country": "BE",
+"lat": 49.89,
+"lon": 5.08,
+"usvh": 0.133,
+"measured_at": 1798029970
+},
+{
+"id": "11000171",
+"city": "Fyrunga",
+"country": "SE",
+"lat": 58.29,
+"lon": 13.11,
+"usvh": 0.145,
+"measured_at": 1798029917
+},
+{
+"id": "11000172",
+"city": "Accra",
+"country": "GH",
+"lat": 5.56,
+"lon": -0.2,
+"usvh": 0.114,
+"measured_at": 1798029958
+},
+{
+"id": "110001B0",
+"city": "New York City",
+"country": "US",
+"lat": 40.72,
+"lon": -73.85,
+"usvh": 0.107,
+"measured_at": 1798029941
+},
+{
+"id": "110001B4",
+"city": "Sofia",
+"country": "BG",
+"lat": 42.64,
+"lon": 23.34,
+"usvh": 0.183,
+"measured_at": 1798029935
+},
+{
+"id": "110001BD",
+"city": "Špačince",
+"country": "SK",
+"lat": 48.44,
+"lon": 17.61,
+"usvh": 0.114,
+"measured_at": 1798029935
+},
+{
+"id": "110001BE",
+"city": "Folsom",
+"country": "US",
+"lat": 38.69,
+"lon": -121.18,
+"usvh": 0.107,
+"measured_at": 1798029941
+},
+{
+"id": "1200000A",
+"city": "Arad",
+"country": "RO",
+"lat": 46.18,
+"lon": 21.31,
+"usvh": 0.11,
+"measured_at": 1798029918
+},
+{
+"id": "12000017",
+"city": "Simcoe",
+"country": "CA",
+"lat": 42.83,
+"lon": -80.31,
+"usvh": 0.11,
+"measured_at": 1798029915
+},
+{
+"id": "1200001A",
+"city": "Ilminster",
+"country": "GB",
+"lat": 50.93,
+"lon": -2.92,
+"usvh": 0.17,
+"measured_at": 1798029954
+},
+{
+"id": "1200001B",
+"city": "Freiberg",
+"country": "DE",
+"lat": 50.88,
+"lon": 13.33,
+"usvh": 0.13,
+"measured_at": 1798029958
+},
+{
+"id": "1200001C",
+"city": "Warsaw",
+"country": "PL",
+"lat": 52.27,
+"lon": 20.98,
+"usvh": 0.12,
+"measured_at": 1798029936
+},
+{
+"id": "1200001D",
+"city": "Porto",
+"country": "PT",
+"lat": 41.11,
+"lon": -8.59,
+"usvh": 0.17,
+"measured_at": 1798029925
+},
+{
+"id": "12000022",
+"city": "Peterborough",
+"country": "GB",
+"lat": 52.55,
+"lon": -0.3,
+"usvh": 0.18,
+"measured_at": 1798029935
+},
+{
+"id": "12000023",
+"city": "Torquay",
+"country": "AU",
+"lat": -38.31,
+"lon": 144.34,
+"usvh": 0.12,
+"measured_at": 1798029928
+},
+{
+"id": "12000025",
+"city": "Dunedin",
+"country": "NZ",
+"lat": -45.9,
+"lon": 170.51,
+"usvh": 0.09,
+"measured_at": 1798029936
+},
+{
+"id": "1200004B",
+"city": "Chateaugiron",
+"country": "FR",
+"lat": 48.05,
+"lon": -1.5,
+"usvh": 0.12,
+"measured_at": 1798029952
+},
+{
+"id": "12000059",
+"city": "Nispen",
+"country": "NL",
+"lat": 51.48,
+"lon": 4.46,
+"usvh": 0.12,
+"measured_at": 1798029942
+},
+{
+"id": "13000204",
+"city": "Valašske Meziříčí - Brňov",
+"country": "CZ",
+"lat": 49.43,
+"lon": 17.97,
+"usvh": 0.082,
+"measured_at": 1798029900
+},
+{
+"id": "13000207",
+"city": "Vilnius",
+"country": "LT",
+"lat": 54.69,
+"lon": 25.28,
+"usvh": 0.095,
+"measured_at": 1798029949
+},
+{
+"id": "1300020A",
+"city": "Dnipro",
+"country": "UA",
+"lat": 48.47,
+"lon": 35.04,
+"usvh": 0.133,
+"measured_at": 1798029928
+},
+{
+"id": "13000211",
+"city": "Prague",
+"country": "CZ",
+"lat": 50.44,
+"lon": 14.0,
+"usvh": 0.215,
+"measured_at": 1798029924
+},
+{
+"id": "13000214",
+"city": "Melbourne",
+"country": "AU",
+"lat": -37.7,
+"lon": 144.92,
+"usvh": 0.095,
+"measured_at": 1798029965
+},
+{
+"id": "13000215",
+"city": "Rumák Obecný",
+"country": "CZ",
+"lat": 50.67,
+"lon": 14.03,
+"usvh": 0.145,
+"measured_at": 1798029951
+},
+{
+"id": "13000225",
+"city": "Essen",
+"country": "DE",
+"lat": 51.46,
+"lon": 7.01,
+"usvh": 0.107,
+"measured_at": 1798029413
+},
+{
+"id": "1300027B",
+"city": "Prague",
+"country": "CZ",
+"lat": 49.99,
+"lon": 14.36,
+"usvh": 0.12,
+"measured_at": 1798029919
+},
+{
+"id": "130002A0",
+"city": "Prague",
+"country": "CZ",
+"lat": 49.97,
+"lon": 14.39,
+"usvh": 0.133,
+"measured_at": 1798029928
+},
+{
+"id": "13343835",
+"city": "Stříbro",
+"country": "CZ",
+"lat": 49.76,
+"lon": 13.01,
+"usvh": 0.152,
+"measured_at": 1798029939
+},
+{
+"id": "13396608",
+"city": "Karlovy Vary",
+"country": "CZ",
+"lat": 50.23,
+"lon": 12.83,
+"usvh": 0.16,
+"measured_at": 1798029967
+},
+{
+"id": "13396637",
+"city": "Ostrava",
+"country": "CZ",
+"lat": 49.83,
+"lon": 18.15,
+"usvh": 0.133,
+"measured_at": 1798029956
+},
+{
+"id": "133966FD",
+"city": "Oleśnica",
+"country": "PL",
+"lat": 51.21,
+"lon": 17.39,
+"usvh": 0.1,
+"measured_at": 1798029972
+},
+{
+"id": "13999999",
+"city": "Praha",
+"country": "CZ",
+"lat": 50.13,
+"lon": 14.51,
+"usvh": 0.189,
+"measured_at": 1798029888
+},
+{
+"id": "13A9C7F2",
+"city": "Viborg",
+"country": "DK",
+"lat": 56.44,
+"lon": 9.4,
+"usvh": 0.083,
+"measured_at": 1798029967
+},
+{
+"id": "13DA00FF",
+"city": "Almaty",
+"country": "KZ",
+"lat": 43.23,
+"lon": 76.86,
+"usvh": 0.12,
+"measured_at": 1798029770
+},
+{
+"id": "13DABEF0",
+"city": "Prešov",
+"country": "SK",
+"lat": 49.02,
+"lon": 21.28,
+"usvh": 0.202,
+"measured_at": 1798029956
+},
+{
+"id": "13DABEF3",
+"city": "Springfield",
+"country": "US",
+"lat": 43.3,
+"lon": -72.48,
+"usvh": 0.126,
+"measured_at": 1798029950
+},
+{
+"id": "41000006",
+"city": "Bucharest",
+"country": "RO",
+"lat": 44.41,
+"lon": 26.15,
+"usvh": 0.126,
+"measured_at": 1798029963
+},
+{
+"id": "41000007",
+"city": "St Sampsons",
+"country": "GB",
+"lat": 49.48,
+"lon": -2.54,
+"usvh": 0.133,
+"measured_at": 1798029916
+},
+{
+"id": "51000002",
+"city": "St. Wendel",
+"country": "DE",
+"lat": 49.61,
+"lon": 6.95,
+"usvh": 0.499,
+"measured_at": 1798029627
+},
+{
+"id": "5100000F",
+"city": "Corvallis",
+"country": "US",
+"lat": 44.55,
+"lon": -123.31,
+"usvh": 0.114,
+"measured_at": 1798029941
+},
+{
+"id": "51000019",
+"city": "Hereford",
+"country": "GB",
+"lat": 52.06,
+"lon": -2.72,
+"usvh": 0.164,
+"measured_at": 1798029950
+},
+{
+"id": "5100006B",
+"city": "Machynlleth",
+"country": "GB",
+"lat": 52.59,
+"lon": -3.85,
+"usvh": 0.152,
+"measured_at": 1798029931
+},
+{
+"id": "51000073",
+"city": "Hollywood",
+"country": "US",
+"lat": 38.39,
+"lon": -76.58,
+"usvh": 0.082,
+"measured_at": 1798029934
+},
+{
+"id": "510000AC",
+"city": "Pisa",
+"country": "IT",
+"lat": 43.78,
+"lon": 10.34,
+"usvh": 0.107,
+"measured_at": 1798029972
+},
+{
+"id": "510000AD",
+"city": "Calw-Stammheim",
+"country": "DE",
+"lat": 48.7,
+"lon": 8.76,
+"usvh": 0.202,
+"measured_at": 1798029930
+},
+{
+"id": "8200000C",
+"city": "Hoppers Crossing",
+"country": "AU",
+"lat": -37.86,
+"lon": 144.7,
+"usvh": 0.16,
+"measured_at": 1798029959
+},
+{
+"id": "82000012",
+"city": "Almere",
+"country": "NL",
+"lat": 52.4,
+"lon": 5.32,
+"usvh": 0.16,
+"measured_at": 1798029951
+},
+{
+"id": "8200004F",
+"city": "Prangendorf",
+"country": "DE",
+"lat": 54.02,
+"lon": 12.38,
+"usvh": 0.17,
+"measured_at": 1798029958
+},
+{
+"id": "8200005B",
+"city": "Sollentuna",
+"country": "SE",
+"lat": 59.46,
+"lon": 17.89,
+"usvh": 0.12,
+"measured_at": 1798029968
+},
+{
+"id": "8200006C",
+"city": "Rochefort-sur-mer",
+"country": "FR",
+"lat": 45.94,
+"lon": -0.97,
+"usvh": 0.02,
+"measured_at": 1798029954
+},
+{
+"id": "82000079",
+"city": "Broomfield",
+"country": "AU",
+"lat": -37.38,
+"lon": 143.91,
+"usvh": 0.15,
+"measured_at": 1798029957
+},
+{
+"id": "8200007D",
+"city": "Czosnow",
+"country": "PL",
+"lat": 52.37,
+"lon": 20.69,
+"usvh": 0.16,
+"measured_at": 1798029973
+},
+{
+"id": "8200007E",
+"city": "Le Lieu",
+"country": "CH",
+"lat": 46.65,
+"lon": 6.28,
+"usvh": 0.1,
+"measured_at": 1798029964
+},
+{
+"id": "82000084",
+"city": "Nuneaton",
+"country": "GB",
+"lat": 52.53,
+"lon": -1.51,
+"usvh": 0.15,
+"measured_at": 1798029962
+},
+{
+"id": "82000088",
+"city": "Evora",
+"country": "PT",
+"lat": 38.57,
+"lon": -7.91,
+"usvh": 0.13,
+"measured_at": 1798029924
+},
+{
+"id": "82000089",
+"city": "Evora",
+"country": "PT",
+"lat": 38.57,
+"lon": -7.91,
+"usvh": 0.14,
+"measured_at": 1798029920
+},
+{
+"id": "8200008B",
+"city": "Galbiate",
+"country": "IT",
+"lat": 45.82,
+"lon": 9.38,
+"usvh": 0.18,
+"measured_at": 1798029952
+},
+{
+"id": "82000091",
+"city": "Cupertino",
+"country": "US",
+"lat": 37.34,
+"lon": -122.04,
+"usvh": 0.14,
+"measured_at": 1798029919
+},
+{
+"id": "82000095",
+"city": "Magstadt",
+"country": "DE",
+"lat": 48.75,
+"lon": 8.96,
+"usvh": 0.13,
+"measured_at": 1798029923
+},
+{
+"id": "820000DC",
+"city": "Västervik",
+"country": "SE",
+"lat": 57.7,
+"lon": 16.62,
+"usvh": 0.18,
+"measured_at": 1798029938
+},
+{
+"id": "820000E8",
+"city": "Plaisians",
+"country": "FR",
+"lat": 44.23,
+"lon": 5.32,
+"usvh": 0.11,
+"measured_at": 1798029941
+},
+{
+"id": "820000F0",
+"city": "NAAS",
+"country": "IE",
+"lat": 53.22,
+"lon": -6.66,
+"usvh": 0.11,
+"measured_at": 1798029964
+},
+{
+"id": "820000F4",
+"city": "Griffith",
+"country": "AU",
+"lat": -34.33,
+"lon": 146.1,
+"usvh": 0.2,
+"measured_at": 1798029918
+},
+{
+"id": "820000FA",
+"city": "Port",
+"country": "CH",
+"lat": 47.11,
+"lon": 7.26,
+"usvh": 0.16,
+"measured_at": 1798029958
+},
+{
+"id": "820000FB",
+"city": "Montfort,QC, Canada",
+"country": "CA",
+"lat": 45.86,
+"lon": -74.39,
+"usvh": 0.1,
+"measured_at": 1798029948
+},
+{
+"id": "8200010A",
+"city": "Hailuoto",
+"country": "FI",
+"lat": 65.01,
+"lon": 24.73,
+"usvh": 0.12,
+"measured_at": 1798029947
+},
+{
+"id": "82000114",
+"city": "Aarau",
+"country": "CH",
+"lat": 47.39,
+"lon": 8.06,
+"usvh": 0.15,
+"measured_at": 1798029931
+},
+{
+"id": "82000130",
+"city": "Delungra NSW",
+"country": "AU",
+"lat": -29.65,
+"lon": 150.83,
+"usvh": 0.13,
+"measured_at": 1798029973
+},
+{
+"id": "82000137",
+"city": "Toronto",
+"country": "CA",
+"lat": 43.67,
+"lon": -79.3,
+"usvh": 0.12,
+"measured_at": 1798029948
+},
+{
+"id": "82000141",
+"city": "Bucharest",
+"country": "RO",
+"lat": 44.48,
+"lon": 26.04,
+"usvh": 0.11,
+"measured_at": 1798029922
+},
+{
+"id": "8200038F",
+"city": "Narodychi",
+"country": "UA",
+"lat": 51.2,
+"lon": 29.08,
+"usvh": 0.16,
+"measured_at": 1798029919
+},
+{
+"id": "820003CE",
+"city": "Dnipro",
+"country": "UA",
+"lat": 48.41,
+"lon": 35.07,
+"usvh": 0.12,
+"measured_at": 1798029970
+},
+{
+"id": "820003D1",
+"city": "Zhovnine",
+"country": "UA",
+"lat": 49.38,
+"lon": 32.69,
+"usvh": 0.12,
+"measured_at": 1798029937
+},
+{
+"id": "820003D3",
+"city": "Kryvyy Rih",
+"country": "UA",
+"lat": 47.91,
+"lon": 33.39,
+"usvh": 0.15,
+"measured_at": 1798029918
+},
+{
+"id": "820003D5",
+"city": "Bucha",
+"country": "UA",
+"lat": 50.55,
+"lon": 30.21,
+"usvh": 0.14,
+"measured_at": 1798029943
+},
+{
+"id": "820003D7",
+"city": "Marivka",
+"country": "UA",
+"lat": 47.69,
+"lon": 34.99,
+"usvh": 0.11,
+"measured_at": 1798029935
+},
+{
+"id": "820003D9",
+"city": "Zabuyannya (Makariv)",
+"country": "UA",
+"lat": 50.56,
+"lon": 29.65,
+"usvh": 0.12,
+"measured_at": 1798029944
+},
+{
+"id": "820003DA",
+"city": "Mukachevo",
+"country": "UA",
+"lat": 48.44,
+"lon": 22.72,
+"usvh": 0.15,
+"measured_at": 1798029924
+}
+]
+}
