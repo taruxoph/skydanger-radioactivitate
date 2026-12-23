@@ -1,16 +1,23 @@
 name: Update readings
+# `schedule` is best-effort on GitHub (runs can be delayed or dropped) and did not start a single
+# run in this repository's first five hours. So every run also books the next one itself: `next`
+# waits in the `hourly` environment (a 55-minute wait timer; no runner is used while waiting) and
+# then starts this workflow again. `schedule` stays only as a way to restart a broken chain.
+# Stop everything: gh workflow disable update.yml
 on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
-permissions:
-  contents: write
-concurrency:
-  group: update
+permissions: {}
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: write
+    # Two runs never push at the same time.
+    concurrency:
+      group: update
     steps:
       - uses: actions/checkout@v5
       - run: python3 update.py
@@ -23,3 +30,31 @@ jobs:
           git add stations.json
           git commit -m "Update readings"
           git push
+  next:
+    # Also after a failed update: one bad hour must not end the chain. A cancelled run ends it.
+    needs: update
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: hourly
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # A run started by `schedule` or by hand while a chain exists makes a second chain: the one
+      # whose wait ends first stops here, because the other is still waiting.
+      - name: Start the next run
+        run: |
+          waiting=$(gh api "repos/$GH_REPO/actions/workflows/update.yml/runs?status=waiting&per_page=20" \
+            --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID)] | length" || echo 0)
+          if [ "$waiting" -gt 0 ]; then
+            echo "Another run is already waiting; this chain ends here."
+            exit 0
+          fi
+          for attempt in 1 2 3 4 5; do
+            if gh workflow run update.yml --ref "$GITHUB_REF_NAME"; then exit 0; fi
+            sleep 30
+          done
+          exit 1
