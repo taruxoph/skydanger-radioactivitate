@@ -1,6 +1,6 @@
 {
 "version": 1,
-"generated_at": 1798611307,
+"generated_at": 1798614635,
 "unit": "µSv/h",
 "attribution": "Air quality data: uRADMonitor (https://www.uradmonitor.com), licensed under CC BY 4.0",
 "stations": [
@@ -11,7 +11,7 @@
 "lat": 28.66,
 "lon": -81.31,
 "usvh": 0.107,
-"measured_at": 1798611297
+"measured_at": 1798614596
 },
 {
 "id": "1100000A",
@@ -19,8 +19,8 @@
 "country": "DK",
 "lat": 55.87,
 "lon": 12.36,
-"usvh": 0.158,
-"measured_at": 1798611247
+"usvh": 0.152,
+"measured_at": 1798614608
 },
 {
 "id": "1100000E",
@@ -28,8 +28,8 @@
 "country": "RO",
 "lat": 47.11,
 "lon": 21.94,
-"usvh": 0.152,
-"measured_at": 1798611257
+"usvh": 0.139,
+"measured_at": 1798614611
 },
 {
 "id": "11000016",
@@ -38,7 +38,7 @@
 "lat": 59.93,
 "lon": 10.61,
 "usvh": 0.133,
-"measured_at": 1798611296
+"measured_at": 1798614595
 },
 {
 "id": "11000018",
@@ -46,8 +46,8 @@
 "country": "FR",
 "lat": 45.41,
 "lon": 5.66,
-"usvh": 0.133,
-"measured_at": 1798611283
+"usvh": 0.12,
+"measured_at": 1798614581
 },
 {
 "id": "11000023",
@@ -56,7 +56,7 @@
 "lat": 42.92,
 "lon": -78.87,
 "usvh": 0.101,
-"measured_at": 1798610150
+"measured_at": 1798613750
 },
 {
 "id": "11000026",
@@ -64,8 +64,8 @@
 "country": "DE",
 "lat": 49.54,
 "lon": 8.36,
-"usvh": 0.158,
-"measured_at": 1798611249
+"usvh": 0.133,
+"measured_at": 1798614608
 },
 {
 "id": "1100003D",
@@ -74,7 +74,7 @@
 "lat": 32.37,
 "lon": -99.74,
 "usvh": 0.107,
-"measured_at": 1798611249
+"measured_at": 1798614608
 },
 {
 "id": "11000043",
@@ -82,8 +82,8 @@
 "country": "CA",
 "lat": 43.53,
 "lon": -79.85,
-"usvh": 0.101,
-"measured_at": 1798611251
+"usvh": 0.126,
+"measured_at": 1798614609
 },
 {
 "id": "11000044",
@@ -92,7 +92,7 @@
 "lat": -34.93,
 "lon": 138.6,
 "usvh": 0.095,
-"measured_at": 1798611287
+"measured_at": 1798614585
 },
 {
 "id": "11000055",
@@ -100,8 +100,8 @@
 "country": "US",
 "lat": 32.82,
 "lon": -117.2,
-"usvh": 0.133,
-"measured_at": 1798611291
+"usvh": 0.114,
+"measured_at": 1798614589
 },
 {
 "id": "11000059",
@@ -109,8 +109,8 @@
 "country": "AT",
 "lat": 48.42,
 "lon": 15.56,
-"usvh": 0.114,
-"measured_at": 1798611265
+"usvh": 0.133,
+"measured_at": 1798614624
 },
 {
 "id": "1100005E",
@@ -119,7 +119,7 @@
 "lat": 63.84,
 "lon": 20.48,
 "usvh": 0.114,
-"measured_at": 1798611289
+"measured_at": 1798614587
 },
 {
 "id": "11000064",
@@ -128,7 +128,7 @@
 "lat": 47.03,
 "lon": 7.24,
 "usvh": 0.114,
-"measured_at": 1798611261
+"measured_at": 1798614619
 },
 {
 "id": "1100006E",
@@ -137,7 +137,7 @@
 "lat": 55.96,
 "lon": -3.28,
 "usvh": 0.171,
-"measured_at": 1798611295
+"measured_at": 1798614594
 },
 {
 "id": "11000074",
@@ -146,7 +146,7 @@
 "lat": 38.75,
 "lon": -8.96,
 "usvh": 0.12,
-"measured_at": 1798611272
+"measured_at": 1798614630
 },
 {
 "id": "11000078",
@@ -154,8 +154,8 @@
 "country": "BE",
 "lat": 51.3,
 "lon": 4.68,
-"usvh": 0.145,
-"measured_at": 1798611290
+"usvh": 0.126,
+"measured_at": 1798614588
 },
 {
 "id": "1100007B",
@@ -163,8 +163,8 @@
 "country": "US",
 "lat": 42.13,
 "lon": -83.22,
-"usvh": 0.12,
-"measured_at": 1798611288
+"usvh": 0.114,
+"measured_at": 1798614586
 },
 {
 "id": "1100007E",
@@ -172,8 +172,8 @@
 "country": "US",
 "lat": 32.68,
 "lon": -97.78,
-"usvh": 0.133,
-"measured_at": 1798611306
+"usvh": 0.139,
+"measured_at": 1798614595
 },
 {
 "id": "11000083",
@@ -181,8 +181,8 @@
 "country": "DE",
 "lat": 49.34,
 "lon": 8.15,
-"usvh": 0.139,
-"measured_at": 1798611247
+"usvh": 0.152,
+"measured_at": 1798614607
 },
 {
 "id": "1100008F",
@@ -190,8 +190,8 @@
 "country": "US",
 "lat": 34.25,
 "lon": -119.16,
-"usvh": 0.139,
-"measured_at": 1798611285
+"usvh": 0.158,
+"measured_at": 1798614583
 },
 {
 "id": "11000092",
@@ -199,8 +199,8 @@
 "country": "LI",
 "lat": 47.16,
 "lon": 9.51,
-"usvh": 0.114,
-"measured_at": 1798611247
+"usvh": 0.088,
+"measured_at": 1798614607
 },
 {
 "id": "11000097",
@@ -208,8 +208,8 @@
 "country": "US",
 "lat": 39.1,
 "lon": -94.58,
-"usvh": 0.139,
-"measured_at": 1798611305
+"usvh": 0.145,
+"measured_at": 1798614601
 },
 {
 "id": "110000A2",
@@ -217,8 +217,8 @@
 "country": "IE",
 "lat": 53.27,
 "lon": -7.83,
-"usvh": 0.133,
-"measured_at": 1798611287
+"usvh": 0.114,
+"measured_at": 1798614586
 },
 {
 "id": "110000A6",
@@ -226,8 +226,8 @@
 "country": "US",
 "lat": 44.15,
 "lon": -103.31,
-"usvh": 0.12,
-"measured_at": 1798611303
+"usvh": 0.126,
+"measured_at": 1798614599
 },
 {
 "id": "110000A9",
@@ -235,8 +235,8 @@
 "country": "IT",
 "lat": 44.34,
 "lon": 9.23,
-"usvh": 0.12,
-"measured_at": 1798611295
+"usvh": 0.095,
+"measured_at": 1798614593
 },
 {
 "id": "110000AC",
@@ -245,7 +245,7 @@
 "lat": 44.8,
 "lon": -63.39,
 "usvh": 0.12,
-"measured_at": 1798611305
+"measured_at": 1798614600
 },
 {
 "id": "110000B7",
@@ -254,7 +254,7 @@
 "lat": 37.73,
 "lon": -89.2,
 "usvh": 0.114,
-"measured_at": 1798611291
+"measured_at": 1798614589
 },
 {
 "id": "110000BB",
@@ -262,8 +262,8 @@
 "country": "US",
 "lat": 35.57,
 "lon": -120.71,
-"usvh": 0.114,
-"measured_at": 1798611266
+"usvh": 0.126,
+"measured_at": 1798614627
 },
 {
 "id": "110000BD",
@@ -271,17 +271,17 @@
 "country": "DE",
 "lat": 48.77,
 "lon": 8.73,
-"usvh": 0.152,
-"measured_at": 1798611255
+"usvh": 0.126,
+"measured_at": 1798614613
 },
 {
 "id": "110000BF",
 "city": "Klagenfurt-Viktring",
 "country": "AT",
 "lat": 46.59,
-"lon": 14.28,
-"usvh": 0.145,
-"measured_at": 1798611296
+"lon": 14.29,
+"usvh": 0.171,
+"measured_at": 1798614625
 },
 {
 "id": "110000C3",
@@ -290,7 +290,7 @@
 "lat": 49.82,
 "lon": 9.86,
 "usvh": 0.189,
-"measured_at": 1798611267
+"measured_at": 1798614625
 },
 {
 "id": "110000CE",
@@ -298,8 +298,8 @@
 "country": "US",
 "lat": 38.96,
 "lon": -77.12,
-"usvh": 0.101,
-"measured_at": 1798611280
+"usvh": 0.12,
+"measured_at": 1798614579
 },
 {
 "id": "110000D7",
@@ -307,8 +307,8 @@
 "country": "AU",
 "lat": -42.92,
 "lon": 147.26,
-"usvh": 0.082,
-"measured_at": 1798611271
+"usvh": 0.139,
+"measured_at": 1798614629
 },
 {
 "id": "110000DA",
@@ -317,7 +317,7 @@
 "lat": 45.39,
 "lon": -84.9,
 "usvh": 0.101,
-"measured_at": 1798611273
+"measured_at": 1798614631
 },
 {
 "id": "110000E1",
@@ -325,8 +325,8 @@
 "country": "AU",
 "lat": -34.7,
 "lon": 138.66,
-"usvh": 0.082,
-"measured_at": 1798611305
+"usvh": 0.088,
+"measured_at": 1798614601
 },
 {
 "id": "110000E6",
@@ -335,7 +335,7 @@
 "lat": 41.08,
 "lon": 14.35,
 "usvh": 0.145,
-"measured_at": 1798611265
+"measured_at": 1798614622
 },
 {
 "id": "11000106",
@@ -344,7 +344,7 @@
 "lat": 52.56,
 "lon": 1.02,
 "usvh": 0.158,
-"measured_at": 1798611274
+"measured_at": 1798614632
 },
 {
 "id": "1100010F",
@@ -352,8 +352,8 @@
 "country": "CH",
 "lat": 47.35,
 "lon": 8.72,
-"usvh": 0.126,
-"measured_at": 1798611299
+"usvh": 0.12,
+"measured_at": 1798614597
 },
 {
 "id": "11000115",
@@ -362,7 +362,7 @@
 "lat": 50.7,
 "lon": 3.14,
 "usvh": 0.158,
-"measured_at": 1798611249
+"measured_at": 1798614608
 },
 {
 "id": "11000116",
@@ -370,8 +370,8 @@
 "country": "RO",
 "lat": 44.42,
 "lon": 26.04,
-"usvh": 0.082,
-"measured_at": 1798611266
+"usvh": 0.101,
+"measured_at": 1798614624
 },
 {
 "id": "1100011D",
@@ -379,8 +379,8 @@
 "country": "IE",
 "lat": 53.3,
 "lon": -6.26,
-"usvh": 0.126,
-"measured_at": 1798611276
+"usvh": 0.12,
+"measured_at": 1798614635
 },
 {
 "id": "1100011F",
@@ -388,8 +388,8 @@
 "country": "RO",
 "lat": 44.74,
 "lon": 25.06,
-"usvh": 0.126,
-"measured_at": 1798611291
+"usvh": 0.133,
+"measured_at": 1798614589
 },
 {
 "id": "11000120",
@@ -397,8 +397,8 @@
 "country": "NO",
 "lat": 66.22,
 "lon": 13.39,
-"usvh": 0.126,
-"measured_at": 1798611270
+"usvh": 0.107,
+"measured_at": 1798614631
 },
 {
 "id": "11000121",
@@ -406,8 +406,8 @@
 "country": "RO",
 "lat": 44.42,
 "lon": 26.01,
-"usvh": 0.133,
-"measured_at": 1798611268
+"usvh": 0.126,
+"measured_at": 1798613606
 },
 {
 "id": "11000126",
@@ -416,7 +416,7 @@
 "lat": 45.77,
 "lon": 24.2,
 "usvh": 0.152,
-"measured_at": 1798611278
+"measured_at": 1798614634
 },
 {
 "id": "11000128",
@@ -424,8 +424,8 @@
 "country": "AU",
 "lat": -36.8,
 "lon": 144.68,
-"usvh": 0.107,
-"measured_at": 1798611246
+"usvh": 0.12,
+"measured_at": 1798614606
 },
 {
 "id": "1100012C",
@@ -433,8 +433,8 @@
 "country": "UA",
 "lat": 51.28,
 "lon": 30.22,
-"usvh": 0.189,
-"measured_at": 1798611305
+"usvh": 0.208,
+"measured_at": 1798614600
 },
 {
 "id": "1100012E",
@@ -442,8 +442,8 @@
 "country": "UA",
 "lat": 49.29,
 "lon": 30.51,
-"usvh": 0.158,
-"measured_at": 1798611246
+"usvh": 0.145,
+"measured_at": 1798614005
 },
 {
 "id": "1100013A",
@@ -451,8 +451,8 @@
 "country": "LT",
 "lat": 54.7,
 "lon": 25.25,
-"usvh": 0.139,
-"measured_at": 1798611245
+"usvh": 0.133,
+"measured_at": 1798614604
 },
 {
 "id": "1100013D",
@@ -460,8 +460,8 @@
 "country": "RO",
 "lat": 44.08,
 "lon": 28.63,
-"usvh": 0.12,
-"measured_at": 1798611200
+"usvh": 0.126,
+"measured_at": 1798614617
 },
 {
 "id": "1100013F",
@@ -469,8 +469,8 @@
 "country": "RO",
 "lat": 44.48,
 "lon": 26.07,
-"usvh": 0.145,
-"measured_at": 1798611289
+"usvh": 0.133,
+"measured_at": 1798614587
 },
 {
 "id": "11000147",
@@ -478,8 +478,8 @@
 "country": "UA",
 "lat": 49.26,
 "lon": 23.85,
-"usvh": 0.133,
-"measured_at": 1798611260
+"usvh": 0.164,
+"measured_at": 1798614618
 },
 {
 "id": "1100014E",
@@ -488,7 +488,7 @@
 "lat": 34.4,
 "lon": 132.47,
 "usvh": 0.139,
-"measured_at": 1798611306
+"measured_at": 1798614600
 },
 {
 "id": "11000151",
@@ -496,8 +496,17 @@
 "country": "UA",
 "lat": 48.34,
 "lon": 24.57,
-"usvh": 0.101,
-"measured_at": 1798611257
+"usvh": 0.114,
+"measured_at": 1798614616
+},
+{
+"id": "11000152",
+"city": "Cherkasy",
+"country": "UA",
+"lat": 49.41,
+"lon": 32.05,
+"usvh": 0.164,
+"measured_at": 1798614585
 },
 {
 "id": "11000154",
@@ -505,8 +514,8 @@
 "country": "UA",
 "lat": 47.91,
 "lon": 31.31,
-"usvh": 0.158,
-"measured_at": 1798611277
+"usvh": 0.152,
+"measured_at": 1798614587
 },
 {
 "id": "11000165",
@@ -514,8 +523,8 @@
 "country": "BE",
 "lat": 49.89,
 "lon": 5.08,
-"usvh": 0.158,
-"measured_at": 1798611250
+"usvh": 0.139,
+"measured_at": 1798614608
 },
 {
 "id": "11000171",
@@ -523,8 +532,8 @@
 "country": "SE",
 "lat": 58.29,
 "lon": 13.11,
-"usvh": 0.139,
-"measured_at": 1798611287
+"usvh": 0.126,
+"measured_at": 1798614585
 },
 {
 "id": "11000172",
@@ -532,8 +541,8 @@
 "country": "GH",
 "lat": 5.56,
 "lon": -0.2,
-"usvh": 0.107,
-"measured_at": 1798611271
+"usvh": 0.095,
+"measured_at": 1798614629
 },
 {
 "id": "110001B0",
@@ -542,7 +551,7 @@
 "lat": 40.72,
 "lon": -73.85,
 "usvh": 0.12,
-"measured_at": 1798611298
+"measured_at": 1798614596
 },
 {
 "id": "110001B4",
@@ -550,8 +559,8 @@
 "country": "BG",
 "lat": 42.64,
 "lon": 23.34,
-"usvh": 0.164,
-"measured_at": 1798611284
+"usvh": 0.171,
+"measured_at": 1798614583
 },
 {
 "id": "110001BD",
@@ -559,8 +568,8 @@
 "country": "SK",
 "lat": 48.44,
 "lon": 17.61,
-"usvh": 0.114,
-"measured_at": 1798611283
+"usvh": 0.095,
+"measured_at": 1798614592
 },
 {
 "id": "110001BE",
@@ -568,8 +577,8 @@
 "country": "US",
 "lat": 38.69,
 "lon": -121.18,
-"usvh": 0.083,
-"measured_at": 1798611262
+"usvh": 0.089,
+"measured_at": 1798614634
 },
 {
 "id": "1200000A",
@@ -577,8 +586,8 @@
 "country": "RO",
 "lat": 46.18,
 "lon": 21.31,
-"usvh": 0.11,
-"measured_at": 1798611245
+"usvh": 0.12,
+"measured_at": 1798614604
 },
 {
 "id": "12000017",
@@ -587,7 +596,7 @@
 "lat": 42.83,
 "lon": -80.31,
 "usvh": 0.11,
-"measured_at": 1798611278
+"measured_at": 1798614576
 },
 {
 "id": "1200001A",
@@ -595,8 +604,8 @@
 "country": "GB",
 "lat": 50.93,
 "lon": -2.92,
-"usvh": 0.12,
-"measured_at": 1798611268
+"usvh": 0.14,
+"measured_at": 1798614626
 },
 {
 "id": "1200001B",
@@ -604,8 +613,8 @@
 "country": "DE",
 "lat": 50.88,
 "lon": 13.33,
-"usvh": 0.11,
-"measured_at": 1798611283
+"usvh": 0.15,
+"measured_at": 1798614581
 },
 {
 "id": "1200001C",
@@ -613,8 +622,8 @@
 "country": "PL",
 "lat": 52.27,
 "lon": 20.98,
-"usvh": 0.1,
-"measured_at": 1798611251
+"usvh": 0.11,
+"measured_at": 1798614625
 },
 {
 "id": "1200001D",
@@ -622,17 +631,17 @@
 "country": "PT",
 "lat": 41.11,
 "lon": -8.59,
-"usvh": 0.16,
-"measured_at": 1798611293
+"usvh": 0.15,
+"measured_at": 1798614589
 },
 {
 "id": "12000022",
 "city": "Peterborough",
 "country": "GB",
-"lat": 52.55,
+"lat": 52.56,
 "lon": -0.3,
-"usvh": 0.08,
-"measured_at": 1798611293
+"usvh": 0.04,
+"measured_at": 1798614591
 },
 {
 "id": "12000023",
@@ -641,7 +650,7 @@
 "lat": -38.31,
 "lon": 144.34,
 "usvh": 0.12,
-"measured_at": 1798611305
+"measured_at": 1798614600
 },
 {
 "id": "12000025",
@@ -650,7 +659,7 @@
 "lat": -45.9,
 "lon": 170.51,
 "usvh": 0.09,
-"measured_at": 1798611304
+"measured_at": 1798614599
 },
 {
 "id": "1200004B",
@@ -658,8 +667,8 @@
 "country": "FR",
 "lat": 48.05,
 "lon": -1.5,
-"usvh": 0.11,
-"measured_at": 1798611259
+"usvh": 0.1,
+"measured_at": 1798614619
 },
 {
 "id": "12000059",
@@ -667,8 +676,8 @@
 "country": "NL",
 "lat": 51.48,
 "lon": 4.46,
-"usvh": 0.11,
-"measured_at": 1798611255
+"usvh": 0.1,
+"measured_at": 1798614613
 },
 {
 "id": "13000204",
@@ -677,7 +686,7 @@
 "lat": 49.43,
 "lon": 17.97,
 "usvh": 0.114,
-"measured_at": 1798611300
+"measured_at": 1798614600
 },
 {
 "id": "13000207",
@@ -685,8 +694,8 @@
 "country": "LT",
 "lat": 54.69,
 "lon": 25.28,
-"usvh": 0.114,
-"measured_at": 1798611263
+"usvh": 0.101,
+"measured_at": 1798614621
 },
 {
 "id": "13000211",
@@ -695,7 +704,7 @@
 "lat": 50.44,
 "lon": 14.0,
 "usvh": 0.221,
-"measured_at": 1798611270
+"measured_at": 1798614628
 },
 {
 "id": "13000214",
@@ -703,8 +712,8 @@
 "country": "AU",
 "lat": -37.7,
 "lon": 144.92,
-"usvh": 0.107,
-"measured_at": 1798611246
+"usvh": 0.114,
+"measured_at": 1798614606
 },
 {
 "id": "13000215",
@@ -712,8 +721,8 @@
 "country": "CZ",
 "lat": 50.67,
 "lon": 14.03,
-"usvh": 0.164,
-"measured_at": 1798611252
+"usvh": 0.158,
+"measured_at": 1798614611
 },
 {
 "id": "13000225",
@@ -722,7 +731,7 @@
 "lat": 51.46,
 "lon": 7.01,
 "usvh": 0.114,
-"measured_at": 1798610906
+"measured_at": 1798614033
 },
 {
 "id": "1300027B",
@@ -731,7 +740,7 @@
 "lat": 49.99,
 "lon": 14.36,
 "usvh": 0.12,
-"measured_at": 1798611260
+"measured_at": 1798614618
 },
 {
 "id": "130002A0",
@@ -739,8 +748,8 @@
 "country": "CZ",
 "lat": 49.97,
 "lon": 14.39,
-"usvh": 0.158,
-"measured_at": 1798611258
+"usvh": 0.139,
+"measured_at": 1798614616
 },
 {
 "id": "13343835",
@@ -748,8 +757,8 @@
 "country": "CZ",
 "lat": 49.76,
 "lon": 13.01,
-"usvh": 0.158,
-"measured_at": 1798611254
+"usvh": 0.152,
+"measured_at": 1798614612
 },
 {
 "id": "13396637",
@@ -757,8 +766,8 @@
 "country": "CZ",
 "lat": 49.83,
 "lon": 18.15,
-"usvh": 0.12,
-"measured_at": 1798611288
+"usvh": 0.126,
+"measured_at": 1798614589
 },
 {
 "id": "13999999",
@@ -767,7 +776,7 @@
 "lat": 50.13,
 "lon": 14.51,
 "usvh": 0.183,
-"measured_at": 1798611269
+"measured_at": 1798614627
 },
 {
 "id": "13A9C7F2",
@@ -775,8 +784,8 @@
 "country": "DK",
 "lat": 56.44,
 "lon": 9.4,
-"usvh": 0.083,
-"measured_at": 1798611245
+"usvh": 0.101,
+"measured_at": 1798614608
 },
 {
 "id": "13D6A7F3",
@@ -784,8 +793,8 @@
 "country": "US",
 "lat": 40.09,
 "lon": -83.07,
-"usvh": 0.107,
-"measured_at": 1798611228
+"usvh": 0.082,
+"measured_at": 1798614528
 },
 {
 "id": "13DA00FF",
@@ -793,8 +802,8 @@
 "country": "KZ",
 "lat": 43.23,
 "lon": 76.86,
-"usvh": 0.114,
-"measured_at": 1798611171
+"usvh": 0.12,
+"measured_at": 1798614471
 },
 {
 "id": "13DABEF0",
@@ -802,8 +811,8 @@
 "country": "SK",
 "lat": 49.02,
 "lon": 21.28,
-"usvh": 0.196,
-"measured_at": 1798611277
+"usvh": 0.202,
+"measured_at": 1798614576
 },
 {
 "id": "13DABEF1",
@@ -812,7 +821,7 @@
 "lat": 39.4,
 "lon": -76.6,
 "usvh": 0.114,
-"measured_at": 1798611303
+"measured_at": 1798614607
 },
 {
 "id": "13DABEF3",
@@ -821,7 +830,7 @@
 "lat": 43.3,
 "lon": -72.48,
 "usvh": 0.158,
-"measured_at": 1798611275
+"measured_at": 1798614633
 },
 {
 "id": "41000006",
@@ -829,8 +838,8 @@
 "country": "RO",
 "lat": 44.41,
 "lon": 26.15,
-"usvh": 0.12,
-"measured_at": 1798611297
+"usvh": 0.082,
+"measured_at": 1798614595
 },
 {
 "id": "41000007",
@@ -838,8 +847,8 @@
 "country": "GB",
 "lat": 49.48,
 "lon": -2.54,
-"usvh": 0.114,
-"measured_at": 1798611289
+"usvh": 0.139,
+"measured_at": 1798614587
 },
 {
 "id": "51000002",
@@ -847,8 +856,8 @@
 "country": "DE",
 "lat": 49.61,
 "lon": 6.95,
-"usvh": 1.377,
-"measured_at": 1798611262
+"usvh": 1.737,
+"measured_at": 1798614620
 },
 {
 "id": "5100000F",
@@ -856,8 +865,8 @@
 "country": "US",
 "lat": 44.55,
 "lon": -123.31,
-"usvh": 0.126,
-"measured_at": 1798611290
+"usvh": 0.114,
+"measured_at": 1798614588
 },
 {
 "id": "51000019",
@@ -865,8 +874,8 @@
 "country": "GB",
 "lat": 52.06,
 "lon": -2.72,
-"usvh": 0.171,
-"measured_at": 1798611274
+"usvh": 0.177,
+"measured_at": 1798614631
 },
 {
 "id": "5100006B",
@@ -874,8 +883,8 @@
 "country": "GB",
 "lat": 52.59,
 "lon": -3.85,
-"usvh": 0.171,
-"measured_at": 1798611262
+"usvh": 0.158,
+"measured_at": 1798614620
 },
 {
 "id": "51000073",
@@ -883,8 +892,8 @@
 "country": "US",
 "lat": 38.39,
 "lon": -76.58,
-"usvh": 0.101,
-"measured_at": 1798611255
+"usvh": 0.082,
+"measured_at": 1798614613
 },
 {
 "id": "510000AC",
@@ -892,8 +901,8 @@
 "country": "IT",
 "lat": 43.78,
 "lon": 10.34,
-"usvh": 0.101,
-"measured_at": 1798611289
+"usvh": 0.088,
+"measured_at": 1798614587
 },
 {
 "id": "510000AD",
@@ -901,8 +910,8 @@
 "country": "DE",
 "lat": 48.7,
 "lon": 8.76,
-"usvh": 0.215,
-"measured_at": 1798611249
+"usvh": 0.208,
+"measured_at": 1798614608
 },
 {
 "id": "8200000C",
@@ -910,8 +919,8 @@
 "country": "AU",
 "lat": -37.86,
 "lon": 144.7,
-"usvh": 0.11,
-"measured_at": 1798611286
+"usvh": 0.13,
+"measured_at": 1798614584
 },
 {
 "id": "82000012",
@@ -919,8 +928,8 @@
 "country": "NL",
 "lat": 52.4,
 "lon": 5.32,
-"usvh": 0.15,
-"measured_at": 1798611262
+"usvh": 0.16,
+"measured_at": 1798614620
 },
 {
 "id": "8200004E",
@@ -929,7 +938,7 @@
 "lat": 52.39,
 "lon": 12.85,
 "usvh": 0.14,
-"measured_at": 1798611253
+"measured_at": 1798614611
 },
 {
 "id": "8200004F",
@@ -937,8 +946,8 @@
 "country": "DE",
 "lat": 54.02,
 "lon": 12.38,
-"usvh": 0.19,
-"measured_at": 1798611265
+"usvh": 0.15,
+"measured_at": 1798614624
 },
 {
 "id": "82000051",
@@ -946,8 +955,8 @@
 "country": "BE",
 "lat": 50.89,
 "lon": 4.72,
-"usvh": 0.09,
-"measured_at": 1798611301
+"usvh": 0.1,
+"measured_at": 1798614599
 },
 {
 "id": "8200005B",
@@ -955,8 +964,8 @@
 "country": "SE",
 "lat": 59.46,
 "lon": 17.89,
-"usvh": 0.11,
-"measured_at": 1798611279
+"usvh": 0.14,
+"measured_at": 1798614577
 },
 {
 "id": "8200006C",
@@ -965,7 +974,7 @@
 "lat": 45.94,
 "lon": -0.97,
 "usvh": 0.03,
-"measured_at": 1798611247
+"measured_at": 1798614606
 },
 {
 "id": "82000079",
@@ -974,7 +983,7 @@
 "lat": -37.38,
 "lon": 143.91,
 "usvh": 0.14,
-"measured_at": 1798611260
+"measured_at": 1798614619
 },
 {
 "id": "8200007D",
@@ -982,8 +991,8 @@
 "country": "PL",
 "lat": 52.37,
 "lon": 20.69,
-"usvh": 0.15,
-"measured_at": 1798611248
+"usvh": 0.14,
+"measured_at": 1798614608
 },
 {
 "id": "8200007E",
@@ -991,8 +1000,8 @@
 "country": "CH",
 "lat": 46.65,
 "lon": 6.28,
-"usvh": 0.09,
-"measured_at": 1798611268
+"usvh": 0.13,
+"measured_at": 1798614626
 },
 {
 "id": "82000084",
@@ -1000,8 +1009,8 @@
 "country": "GB",
 "lat": 52.53,
 "lon": -1.51,
-"usvh": 0.1,
-"measured_at": 1798611265
+"usvh": 0.16,
+"measured_at": 1798614623
 },
 {
 "id": "82000088",
@@ -1010,7 +1019,7 @@
 "lat": 38.57,
 "lon": -7.91,
 "usvh": 0.12,
-"measured_at": 1798611281
+"measured_at": 1798614579
 },
 {
 "id": "82000089",
@@ -1019,7 +1028,7 @@
 "lat": 38.57,
 "lon": -7.91,
 "usvh": 0.13,
-"measured_at": 1798611290
+"measured_at": 1798614589
 },
 {
 "id": "8200008B",
@@ -1027,8 +1036,8 @@
 "country": "IT",
 "lat": 45.82,
 "lon": 9.38,
-"usvh": 0.18,
-"measured_at": 1798611262
+"usvh": 0.19,
+"measured_at": 1798614620
 },
 {
 "id": "82000091",
@@ -1036,8 +1045,8 @@
 "country": "US",
 "lat": 37.34,
 "lon": -122.04,
-"usvh": 0.11,
-"measured_at": 1798611273
+"usvh": 0.13,
+"measured_at": 1798614630
 },
 {
 "id": "82000095",
@@ -1045,8 +1054,8 @@
 "country": "DE",
 "lat": 48.75,
 "lon": 8.96,
-"usvh": 0.13,
-"measured_at": 1798611248
+"usvh": 0.14,
+"measured_at": 1798614608
 },
 {
 "id": "820000DC",
@@ -1054,8 +1063,8 @@
 "country": "SE",
 "lat": 57.7,
 "lon": 16.62,
-"usvh": 0.18,
-"measured_at": 1798611295
+"usvh": 0.21,
+"measured_at": 1798614593
 },
 {
 "id": "820000E8",
@@ -1064,7 +1073,7 @@
 "lat": 44.23,
 "lon": 5.32,
 "usvh": 0.12,
-"measured_at": 1798611278
+"measured_at": 1798614576
 },
 {
 "id": "820000F0",
@@ -1073,7 +1082,7 @@
 "lat": 53.22,
 "lon": -6.66,
 "usvh": 0.1,
-"measured_at": 1798611256
+"measured_at": 1798614614
 },
 {
 "id": "820000F4",
@@ -1081,8 +1090,8 @@
 "country": "AU",
 "lat": -34.33,
 "lon": 146.1,
-"usvh": 0.21,
-"measured_at": 1798611259
+"usvh": 0.15,
+"measured_at": 1798614617
 },
 {
 "id": "820000FA",
@@ -1090,8 +1099,8 @@
 "country": "CH",
 "lat": 47.11,
 "lon": 7.26,
-"usvh": 0.13,
-"measured_at": 1798611268
+"usvh": 0.12,
+"measured_at": 1798614626
 },
 {
 "id": "820000FB",
@@ -1099,8 +1108,8 @@
 "country": "CA",
 "lat": 45.86,
 "lon": -74.39,
-"usvh": 0.12,
-"measured_at": 1798611289
+"usvh": 0.09,
+"measured_at": 1798614587
 },
 {
 "id": "8200010A",
@@ -1108,8 +1117,8 @@
 "country": "FI",
 "lat": 65.01,
 "lon": 24.73,
-"usvh": 0.12,
-"measured_at": 1798611247
+"usvh": 0.14,
+"measured_at": 1798614607
 },
 {
 "id": "82000114",
@@ -1117,8 +1126,8 @@
 "country": "CH",
 "lat": 47.39,
 "lon": 8.06,
-"usvh": 0.18,
-"measured_at": 1798611282
+"usvh": 0.16,
+"measured_at": 1798614580
 },
 {
 "id": "82000130",
@@ -1126,8 +1135,8 @@
 "country": "AU",
 "lat": -29.65,
 "lon": 150.83,
-"usvh": 0.13,
-"measured_at": 1798611258
+"usvh": 0.15,
+"measured_at": 1798614616
 },
 {
 "id": "82000137",
@@ -1135,8 +1144,8 @@
 "country": "CA",
 "lat": 43.67,
 "lon": -79.3,
-"usvh": 0.11,
-"measured_at": 1798611295
+"usvh": 0.13,
+"measured_at": 1798614593
 },
 {
 "id": "82000141",
@@ -1144,8 +1153,17 @@
 "country": "RO",
 "lat": 44.48,
 "lon": 26.04,
-"usvh": 0.1,
-"measured_at": 1798611283
+"usvh": 0.09,
+"measured_at": 1798614581
+},
+{
+"id": "82000390",
+"city": "Smoline",
+"country": "UA",
+"lat": 48.6,
+"lon": 31.31,
+"usvh": 0.17,
+"measured_at": 1798614627
 },
 {
 "id": "820003CE",
@@ -1154,7 +1172,7 @@
 "lat": 48.41,
 "lon": 35.07,
 "usvh": 0.1,
-"measured_at": 1798611283
+"measured_at": 1798614611
 },
 {
 "id": "820003D1",
@@ -1162,8 +1180,8 @@
 "country": "UA",
 "lat": 49.38,
 "lon": 32.69,
-"usvh": 0.08,
-"measured_at": 1798611305
+"usvh": 0.13,
+"measured_at": 1798614601
 },
 {
 "id": "820003D3",
@@ -1171,8 +1189,8 @@
 "country": "UA",
 "lat": 47.91,
 "lon": 33.39,
-"usvh": 0.1,
-"measured_at": 1798611261
+"usvh": 0.11,
+"measured_at": 1798614619
 },
 {
 "id": "820003D5",
@@ -1180,8 +1198,8 @@
 "country": "UA",
 "lat": 50.55,
 "lon": 30.21,
-"usvh": 0.15,
-"measured_at": 1798611281
+"usvh": 0.18,
+"measured_at": 1798614579
 },
 {
 "id": "820003D6",
@@ -1189,8 +1207,8 @@
 "country": "UA",
 "lat": 50.33,
 "lon": 26.65,
-"usvh": 0.13,
-"measured_at": 1798611260
+"usvh": 0.12,
+"measured_at": 1798614618
 },
 {
 "id": "820003D9",
@@ -1198,8 +1216,8 @@
 "country": "UA",
 "lat": 50.56,
 "lon": 29.65,
-"usvh": 0.09,
-"measured_at": 1798607275
+"usvh": 0.14,
+"measured_at": 1798614589
 },
 {
 "id": "820003DA",
@@ -1207,8 +1225,8 @@
 "country": "UA",
 "lat": 48.44,
 "lon": 22.72,
-"usvh": 0.13,
-"measured_at": 1798611256
+"usvh": 0.16,
+"measured_at": 1798614615
 }
 ]
 }
